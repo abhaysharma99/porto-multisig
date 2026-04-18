@@ -1779,3 +1779,4 @@ export default function MultisigApp() {
     </div>
   );
 }
+
